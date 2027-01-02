@@ -49,7 +49,7 @@
     "@commitlint/cli": "21.2.4",
     "@commitlint/config-conventional": "21.2.4",
     "@oxc-node/cli": "1.0.3",
-    "@types/node": "24.19.2",
+    "@types/node": "26.6.12",
     "husky": "9.1.7",
     "lint-staged": "17.6.2",
     "oxfmt": "0.80.0",
